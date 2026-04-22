@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Orbitron", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-gray-100 overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .neon-border-cyan {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, inset 0 0 5px #0ff;
+    border-color: #0ff;
+  }
+  .neon-border-pink {
+    box-shadow: 0 0 5px #f0f, 0 0 10px #f0f, inset 0 0 5px #f0f;
+    border-color: #f0f;
+  }
+  .neon-border-green {
+    box-shadow: 0 0 5px #0f0, 0 0 10px #0f0, inset 0 0 5px #0f0;
+    border-color: #0f0;
+  }
+  .neon-text-cyan {
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+    color: #0ff;
+  }
+  .neon-text-pink {
+    text-shadow: 0 0 5px #f0f, 0 0 10px #f0f;
+    color: #f0f;
+  }
+  .neon-text-green {
+    text-shadow: 0 0 5px #0f0, 0 0 10px #0f0;
+    color: #0f0;
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
